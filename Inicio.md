@@ -4,7 +4,14 @@ Temas relacionados a las reglas de escritura del alfabeto coreano (한굴) y reg
 
 ## Navegación.
 
-1. [Básicos](./Básicos)
-2. [Sintáxis](./Sintáxis)
-3. [Saludos](./Saludos)
-4. [Expresiones](./Expresiones)
+Páginas de iniciación:
+
+- [Básicos](./Básicos)
+- [Sintáxis](./Sintáxis)
+- [Saludos](./Saludos)
+- [Expresiones](./Expresiones)
+
+Páginas categorizadas:
+
+- Adjetivos
+  - [Adjetivos como verbos](./Adjetivos-como-verbos)
