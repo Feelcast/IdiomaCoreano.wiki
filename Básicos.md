@@ -1,4 +1,4 @@
-### Si y no
+## Si y no
 
 Algo muy básico es como afirmar o negar algo.
 
@@ -7,7 +7,7 @@ Algo muy básico es como afirmar o negar algo.
 |네/예| Si|
 |아니오| No|
 
-Ejemplos:
+**Ejemplos:**
 
 커피 마실래? "¿Quieres café?
 **아니오**, 괜찮아 "**No**, estoy bien"
@@ -15,7 +15,7 @@ Ejemplos:
 멕시코 사람인가요? "¿Eres mexicano?
 **네**, 멕시코에서 왔어요. "**Si**, soy de México"
 
-### Partículas de tópico, sujeto y objeto
+## Partículas de tópico, sujeto y objeto
 
 Estas partículas se colocan al final de las palabras para indicar su función en la oración.
 
@@ -25,7 +25,7 @@ Estas partículas se colocan al final de las palabras para indicar su función e
 |이/가|Indica que se hace referencia a un sujeto de la oración|
 |은/는|Indica el elemento al que se le quiere dar mas importancia en la oración|
 
-Ejemplos:
+**Ejemplos:**
 
 이 빵집은 **커피를** 맛있어요 "**El café** de esta panadería (objeto) es delicioso."
 
@@ -33,7 +33,7 @@ Ejemplos:
 
 **저는** 멕시코 사람입니다 "**Yo** (Tópico) soy mexicano"
 
-### Ser o no ser
+## Ser o no ser
 
 Estos verbos indican la relación de un sujeto con una cualidad que se le atribuye, comunican si el sujeto "es o no es" algo.
 
@@ -42,7 +42,7 @@ Estos verbos indican la relación de un sujeto con una cualidad que se le atribu
 |이다|Ser|
 |아니다|No ser|
 
-### Existencia
+## Existencia
 
 Los siguientes verbos indican la existencia o ausencia de un sujeto atribuido, tambien pueden indicar si un sujeto "tiene" algo.
 
@@ -51,7 +51,7 @@ Los siguientes verbos indican la existencia o ausencia de un sujeto atribuido, t
 |있다| Existir / tener|
 |없다| No existir/ no tener|
 
-### Plural
+## Plural
 
 Esta partícula puede usarse para denotar una multitud de un sustantivo o modificar pronombres.
 
@@ -59,13 +59,15 @@ Esta partícula puede usarse para denotar una multitud de un sustantivo o modifi
 |-|-|
 |들|Pluraliza sustantivos y pronombres|
 
+**Ejemplos:**
+
 **친구들** 안녕하세요! "Hola **amigos**(Plural)"
 
-### Pertenencia
+## Pertenencia
 
 의/에
 
-### Conjunciones básicas
+## Conjunciones básicas
 
 고/과
 또는
