@@ -1,3 +1,19 @@
+## Expresiones de agradecimiento
+
+## Formas de disculparse
+
+## Frases de supervivencia
+
+## Frases de habla
+
+## Frases imperativas
+
+## Frases de ánimo
+
+## Interjecciones
+
+## Frases para implorar
+
 ## Expresiones de enojo.
 En caso de hacer enojar a alguien es util saber esto...
 
