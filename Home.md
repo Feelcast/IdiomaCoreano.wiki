@@ -16,9 +16,9 @@ Páginas categorizadas:
 - Adjetivos
   - [Adjetivos como verbos](./Adjetivos-como-verbos)
 - Sustantivos
-  -Números
-    -[Nativos](./Nativos)
-    -[Sino-coreanos](./Sino-coreanos)
-    -[Conteo](./Conteo)
-    -[Dinero](./Dinero)
-    -[Matemáticas](./Matemáticas)
+  - Números
+    - [Nativos](./Nativos)
+    - [Sino-coreanos](./Sino-coreanos)
+    - [Conteo](./Conteo)
+    - [Dinero](./Dinero)
+    - [Matemáticas](./Matemáticas)
