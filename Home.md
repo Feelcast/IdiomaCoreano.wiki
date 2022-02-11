@@ -9,9 +9,16 @@ Páginas de iniciación:
 - [Básicos](./Básicos)
 - [Sintáxis](./Sintáxis)
 - [Saludos](./Saludos)
-- [Expresiones](./Expresiones)
+- [Frases comunes](./Frases-comunes)
 
 Páginas categorizadas:
 
 - Adjetivos
   - [Adjetivos como verbos](./Adjetivos-como-verbos)
+- Sustantivos
+  -Números
+    -[Nativos](./Nativos)
+    -[Sino-coreanos](./Sino-coreanos)
+    -[Conteo](./Conteo)
+    -[Dinero](./Dinero)
+    -[Matemáticas](./Matemáticas)

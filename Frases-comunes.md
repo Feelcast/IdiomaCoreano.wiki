@@ -31,7 +31,7 @@
 |Frase|Significado|
 |-|-|
 |괜잖습니다|Estoy bien|
-|도와줘요!||
+|도와줘요!|¡Ayuda!|
 
 ## Frases de habla
 
