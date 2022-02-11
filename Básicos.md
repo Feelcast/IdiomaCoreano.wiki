@@ -64,10 +64,11 @@ Esta partícula puede usarse para denotar una multitud de un sustantivo o modifi
 **친구들** 안녕하세요! "Hola **amigos**(Plural)"
 
 ## Pertenencia
-
-의/에
-
+|Partícula|Significado|
+|-|-|
+|의/에|De|
 ## Conjunciones básicas
-
-고/과
-또는
+|Elemento|Significado|
+|-|-|
+|고/과|Y|
+|또는|O|
