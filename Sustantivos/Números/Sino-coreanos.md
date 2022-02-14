@@ -4,15 +4,27 @@
 
 |Palabra|Significado|
 |-|-|
-|하나|Uno|
-|둘|Dos|
-|셋|Tres|
-|넷|Cuatro|
-|다섯|Cinco|
-|여섯|Seis|
-|일곱|Siete|
-|여덟|Ocho|
-|아홉|Nueve|
-|열|Diez|
+|일|Uno|
+|이|Dos|
+|삼|Tres|
+|사|Cuatro|
+|오|Cinco|
+|육|Seis|
+|칠|Siete|
+|팔|Ocho|
+|구|Nueve|
+|십|Diez|
 
 ## Potencias de 10
+
+|Palabra|Significado|
+|-|-|
+|백|Cien|
+|천|Mil|
+|만|Diez mil|
+|억|Cien millones|
+|조|Un trillón|
+
+## Reglas de composición
+
+## Usos

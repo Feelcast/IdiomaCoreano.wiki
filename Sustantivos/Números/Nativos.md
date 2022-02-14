@@ -18,3 +18,18 @@
 
 ## Múltiplos de 10
 
+|Palabra|Significado|
+|-|-|
+|열|Diez|
+|스물|Veinte|
+|서른|Treinta|
+|마흔|Cuarenta|
+|쉰|Cincuenta|
+|예순|Sesenta|
+|일흔|Setenta|
+|여든|Ochenta|
+|아흔|Noventa|
+
+## Reglas de composición
+
+## Usos
