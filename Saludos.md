@@ -34,6 +34,7 @@ En el idioma coreano existe el equivalente de "saludo" como sustantivo y "saluda
 |Frase|Significado|
 |-|-|
 |환영합니다!|¡Bienvenido!|
+|어서 오세요|Bienvenido (formal)|
 |처음 뵙겠습니다|Un placer conocerte (formal)|
 |만나서 반갑습니다|Mucho gusto (formal)|
 |만나서 반가워요|Mucho gusto (respetuoso)|
@@ -58,6 +59,7 @@ En el idioma coreano existe el equivalente de "saludo" como sustantivo y "saluda
 |잘 자!|¡Buenas noches! (informal)|
 |편히 주무십시오|¡Buenas noches! (formal)|
 |편히 주무세요|Duerme bien (respetuoso)|
+|안녕히 주무세요|Buenas noches (variante respetuosa)|
 
 ## Respuestas cordiales
 
@@ -65,3 +67,11 @@ En el idioma coreano existe el equivalente de "saludo" como sustantivo y "saluda
 |-|-|
 |잘 지냈어요|He estado bien|
 |괜잖아요|Estoy bien|
+
+## Frases educadas (despedidas y saludos varios)
+
+이야기으로 반가워요
+좋은 아침이에요
+좋은 하루 보내세요
+좋은 ___ 보내세요
+

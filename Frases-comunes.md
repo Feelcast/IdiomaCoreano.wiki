@@ -49,6 +49,10 @@
 
 ## Frases para implorar
 
+## Frases varias
+
+잘 먹겠습니다
+
 ## Expresiones de enojo.
 En caso de hacer enojar a alguien es util saber esto...
 
