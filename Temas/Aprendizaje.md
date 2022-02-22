@@ -13,6 +13,9 @@
 |한국어 수업|Clase de coreano|
 |스페인어 수업|Clase de español|
 |영어 수업|Clase de inglés|
+|발음|Pronunciación|
+|쓰기|Escritura|
+|||
 
 ## Frases
 |Frase|Significado|
