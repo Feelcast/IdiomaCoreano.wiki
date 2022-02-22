@@ -50,8 +50,9 @@
 ## Frases para implorar
 
 ## Frases varias
-
-잘 먹겠습니다
+|Frase|Significado|
+|-|-|
+|잘 먹겠습니다|Provecho/Gracias por la comida|
 
 ## Expresiones de enojo.
 En caso de hacer enojar a alguien es util saber esto...

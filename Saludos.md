@@ -69,9 +69,10 @@ En el idioma coreano existe el equivalente de "saludo" como sustantivo y "saluda
 |괜잖아요|Estoy bien|
 
 ## Frases educadas (despedidas y saludos varios)
-
-이야기으로 반가워요
-좋은 아침이에요
-좋은 하루 보내세요
-좋은 ___ 보내세요
+|Frase|Significado|
+|-|-|
+|이야기으로 반가워요|Un gusto hablar contigo|
+|좋은 아침이에요|Buenos dias|
+|좋은 하루 보내세요|Ten un buen dia|
+|좋은 ___ 보내세요|Ten un buen ____/Feliz ____|
 
