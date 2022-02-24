@@ -53,6 +53,9 @@
 |Frase|Significado|
 |-|-|
 |잘 먹겠습니다|Provecho/Gracias por la comida|
+잠깐만(요)
+잘 부탁드립니다.
+
 
 ## Expresiones de enojo.
 En caso de hacer enojar a alguien es util saber esto...

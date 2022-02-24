@@ -40,7 +40,7 @@ En el idioma coreano existe el equivalente de "saludo" como sustantivo y "saluda
 |만나서 반가워요|Mucho gusto (respetuoso)|
 |반가워요|Un gusto (respetuoso)|
 |어떻게 지냈어요?|¿Como has estado?|
-|잘 지냈어요?|¿Todo bien?|
+|잘 지내세요?|¿Todo bien?|
 
 ## Despedidas
 
