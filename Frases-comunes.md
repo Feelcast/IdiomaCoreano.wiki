@@ -53,8 +53,9 @@
 |Frase|Significado|
 |-|-|
 |잘 먹겠습니다|Provecho/Gracias por la comida|
-잠깐만(요)
-잘 부탁드립니다.
+|잠깐만(요)|Un momento|
+|잘 부탁드립니다|Espero su cooperación|
+|무슨 일이야?|¿Qué pasa?|
 
 
 ## Expresiones de enojo.

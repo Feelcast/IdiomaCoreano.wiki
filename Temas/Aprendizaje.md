@@ -15,7 +15,11 @@
 |영어 수업|Clase de inglés|
 |발음|Pronunciación|
 |쓰기|Escritura|
-|||
+|말하기|Habla|
+|듣기||
+|읽기||
+|선생님||
+|학생||
 
 ## Frases
 |Frase|Significado|
